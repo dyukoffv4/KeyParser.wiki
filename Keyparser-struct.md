@@ -8,9 +8,9 @@ There are all types and classes of __Keyparser__:
         typedef vector<string> Args;
         typedef vector<pair<Key, Task>> TaskTree;
 
-        class `[Key](https://github.com/dyukoffv4/KeyParser/wiki/Key-module)`;
-        class [Parser](https://github.com/dyukoffv4/KeyParser/wiki/Parser-module);
-        class [Task](https://github.com/dyukoffv4/KeyParser/wiki/Task-module);
+        class Key;
+        class Parser;
+        class Task;
     }
 
 _vector, string, pair and e.g. are STL containers._
