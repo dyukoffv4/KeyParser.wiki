@@ -1,0 +1,21 @@
+### About Keypaser source struct
+
+All classes, types, function of __Keyparser__ are containing in namespace _keypaser_.
+
+There are all types and classes of __Keyparser__:
+
+    namespace keyparser {
+        typedef vector<string> Args;
+        typedef vector<pair<Key, Task>> TaskTree;
+
+        class Key;
+        class Parser;
+        class Task;
+    }
+
+_vector, string, pair and e.g. are STL containers._
+
+Types _Args_ and _TaskTree_ not intended for users and used in internal __Keyparser__ processes.
+Class _Task_ has unfinished functionality and will change as new modules and classes are added. More about it here.
+
+Learn more about modules: Key, Parser, Task.
